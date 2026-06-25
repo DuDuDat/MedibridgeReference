@@ -1,0 +1,389 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    gap: 20px;
+    overflow: hidden;
+}
+
+/* 1. 상단 요약 카드 영역 */
+.summaryRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+.summaryCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.summaryTitle {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #64748b;
+}
+
+.summaryValue {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.colorTeal {
+    color: #0d9488;
+}
+
+.colorGreen {
+    color: #059669;
+}
+
+.colorAmber {
+    color: #d97706;
+}
+
+/* 2. 하단 메인 레이아웃 (좌우 2단 분할) */
+.contentRow {
+    display: flex;
+    gap: 24px;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* 좌측 대기 환자 목록 카드 */
+.leftColumn {
+    flex: 5.5;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 16px 24px 24px 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 0;
+}
+
+/* 우측 제어 및 보류 카드 컨테이너 */
+.rightColumn {
+    flex: 4.5;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* 우측 개별 카드들 */
+.rightCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 16px 24px 24px 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.rightCardBed {
+    flex: 5.5;
+}
+
+.rightCardFlex {
+    flex: 4.5;
+}
+
+/* 3. 내부 요소 스타일 */
+.cardTitleRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    flex-shrink: 0;
+}
+
+.cardTitle {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* 필터 행 */
+.filterRow {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+}
+
+.searchInput {
+    flex: 1;
+}
+
+/* 탭 컨테이너 */
+.tabContainer {
+    flex-shrink: 0;
+}
+
+/* 테이블 영역 */
+.tableContainer {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+/* 환자 정보 텍스트 */
+.boldText {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.normalText {
+    font-weight: 600;
+    color: #475569;
+}
+
+.patientIdText {
+    font-size: 12px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.ellipsisText {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.activeRow {
+    background-color: #f0fdfa !important; /* Teal 연하게 행 강조 */
+}
+
+/* 접수 구분 Dot */
+.statusDotWrapper {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.statusDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.statusDotReserve {
+    background-color: #0d9488; /* 예약 청록색 */
+}
+
+.statusDotWait {
+    background-color: #3b82f6; /* 당일 파란색 */
+}
+
+.statusText {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* 실시간 베드 카드 그리드 (callingBoard 구조 모방) */
+.bedBoard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+    margin-bottom: 12px;
+    padding-right: 4px;
+}
+
+.bedItemCard {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+    box-sizing: border-box;
+    height: 100px;
+}
+
+.bedItemHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.bedItemName {
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.badgeWrapper {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.statusBadge {
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.badgeProgress {
+    background-color: #ccfbf1;
+    color: #0d9488;
+}
+
+.badgeEmpty {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+
+.badgeConflict {
+    background-color: #fee2e2;
+    color: #ef4444;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #fecaca;
+    animation: flash 1.5s infinite;
+}
+
+@keyframes flash {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.bedItemContent {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.patientInfoWrapper {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1;
+}
+
+.bedPatientInfoWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 24px;
+    gap: 8px;
+}
+
+.patientTherapyText {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1;
+}
+
+.patientNameText {
+    color: #0f172a;
+    font-weight: 800;
+}
+
+.therapyNameText {
+    color: #64748b;
+    font-size: 11.5px;
+    font-weight: 500;
+}
+
+.bedTimerText {
+    font-family: monospace;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #0d9488;
+    flex-shrink: 0;
+}
+
+.emptyStateText {
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.bedItemFooter {
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.bedItemFooter button {
+    height: 24px !important;
+    font-size: 11px !important;
+    padding: 2px 8px !important;
+    border-radius: 4px !important;
+}
+
+.guideText {
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.settingsIconButton {
+    background: transparent;
+    border: none;
+    padding: 2px;
+    margin: 0;
+    cursor: pointer;
+    color: #94a3b8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.settingsIconButton svg {
+    display: block;
+}
+
+.settingsIconButton:hover {
+    color: #0d9488;
+    background-color: #f0fdfa;
+}

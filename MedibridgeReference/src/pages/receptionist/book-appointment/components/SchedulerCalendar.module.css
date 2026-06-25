@@ -1,0 +1,361 @@
+/* --- Scheduler Calendar Wrapper Card --- */
+.calendarCard {
+    flex: 2.8;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03);
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    min-height: 0;
+    margin-top: 16px;
+}
+
+/* Control Bar (상단 컨트롤러 그룹) */
+.controlBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    flex-shrink: 0;
+}
+
+.navGroup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dateNavigator {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.navBtn {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.navBtn:hover {
+    background: #ffffff;
+    border-color: #059669;
+    color: #059669;
+}
+
+.rangeText {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    width: 54px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.todayBtn {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.todayBtn:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #1e293b;
+}
+
+/* 오늘 버튼 우측 텍스트 연/월 표시 */
+.monthDisplayText {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-left: 8px;
+    display: inline-flex;
+    align-items: center;
+    height: 28px;
+    line-height: 1;
+}
+
+.filterGroup {
+    position: relative;
+}
+
+.filterBtn {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-sizing: border-box;
+}
+
+.filterBtn:hover {
+    border-color: #059669;
+    color: #059669;
+    background-color: #f0fdf4;
+}
+
+.filterBtnActive {
+    border-color: #059669;
+    color: #ffffff;
+    background-color: #059669;
+}
+
+.filterBtnActive:hover {
+    background-color: #047857;
+    color: #ffffff;
+}
+
+
+
+/* --- Table Wrapper (높이 조절 및 스크롤 메커니즘) --- */
+.tableWrapper {
+    width: 100%;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    flex: 0 1 auto;
+    min-height: 0;
+    height: auto;
+    max-height: 100%;
+}
+
+.headerContainer {
+    width: 100%;
+    flex: 0 0 auto;
+    padding-right: 6px; /* 스크롤바 너비만큼의 여백 지정 */
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.bodyContainer {
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+/* 바디 컨테이너 전용 슬림 스크롤바 스타일 */
+.bodyContainer::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.bodyContainer::-webkit-scrollbar-button {
+    display: none;
+}
+
+.bodyContainer::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.bodyContainer::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+}
+
+.bodyContainer::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Scheduler Table (캘린더 본연의 스타일링) */
+.schedulerTable {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.tableHeaderCell {
+    background-color: #ffffff;
+    border-bottom: 2px solid #edf2f7;
+    border-right: 1px solid #edf2f7;
+    padding: 12px 6px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    color: #475569;
+    text-align: center;
+    box-sizing: border-box;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tableHeaderCell:first-child {
+    width: 120px; /* 의료진 컬럼 너비 고정 */
+    text-align: left;
+    padding-left: 14px;
+}
+
+.tableHeaderCell:last-child {
+    border-right: none;
+}
+
+.tableCell {
+    border-bottom: 1px solid #edf2f7;
+    border-right: 1px solid #edf2f7;
+    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
+    height: 72px;
+    position: relative;
+}
+
+.tableCell:last-child {
+    border-right: none;
+}
+
+/* Weekend Header and Cell Colors */
+.satHeader {
+    color: #2563eb;
+}
+
+.sunHeader {
+    color: #dc2626;
+}
+
+.satCell {
+    background-color: #fafcfe;
+}
+
+.sunCell {
+    background-color: #fffafb;
+}
+
+/* Closed Cell (휴진) */
+.closedCell {
+    background: repeating-linear-gradient(
+        45deg,
+        #f8fafc,
+        #f8fafc 6px,
+        #f1f5f9 6px,
+        #f1f5f9 12px
+    ) !important;
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    cursor: not-allowed;
+    user-select: none;
+}
+
+/* Cell Interactive & Hover States */
+.clickableCell {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.clickableCell:hover {
+    background-color: #f0fdf4 !important;
+}
+
+.selectedCell {
+    background-color: #f0fdf4 !important;
+    box-shadow: none !important;
+}
+
+.selectedCheckWrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 26px;
+    height: 26px;
+    background-color: #059669; /* 브랜드 메인 초록 */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25);
+    pointer-events: none;
+}
+
+.checkIcon {
+    width: 14px;
+    height: 14px;
+}
+
+/* Doctor Profile Cell Layout */
+.doctorCell {
+    background-color: #ffffff;
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid #edf2f7;
+    border-right: 1px solid #edf2f7;
+    box-sizing: border-box;
+}
+
+.doctorProfile {
+    display: flex;
+    flex-direction: column;
+}
+
+.doctorHeader {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    margin-bottom: 3px;
+}
+
+.doctorName {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.doctorDept {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+    margin-top: 4px;
+    display: inline-block;
+}
+
+

@@ -1,0 +1,88 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #475569;
+    text-align: left;
+    user-select: none;
+}
+
+.required {
+    color: #dc2626;
+}
+
+.content {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.errorMessage {
+    font-size: 11px;
+    color: #dc2626;
+    text-align: left;
+}
+
+/* Size variants */
+.size_xs {
+    gap: 4px;
+}
+.size_xs .label {
+    font-size: 11.5px;
+}
+
+.size_sm {
+    gap: 6px;
+}
+.size_sm .label {
+    font-size: 12.5px;
+}
+
+.size_md {
+    gap: 8px;
+}
+.size_md .label {
+    font-size: 13.5px;
+}
+
+.size_lg {
+    gap: 10px;
+}
+.size_lg .label {
+    font-size: 15px;
+}
+
+/* split variant */
+.splitGroup {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+}
+
+.segment {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.separator {
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 500;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+/* field-button variant */
+.fieldButtonGroup {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    width: 100%;
+    gap: 8px;
+}

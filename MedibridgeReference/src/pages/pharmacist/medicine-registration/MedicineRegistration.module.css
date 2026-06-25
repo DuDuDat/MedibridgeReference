@@ -1,0 +1,220 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* 메인 리스트 카드 (필터 + 테이블 통합) */
+.listCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow: hidden;
+    height: 100%;
+}
+
+/* 상단 필터 행 */
+.filterRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.inputWrapper {
+    flex: 1;
+}
+
+.registerBtn {
+    background: #0d9488 !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 4px rgba(13, 148, 136, 0.1) !important;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.registerBtn:hover {
+    background: #0f766e !important;
+}
+
+/* 하단 테이블 래퍼 */
+.tableWrapper {
+    width: 100%;
+    box-sizing: border-box;
+    flex: 1;
+    overflow: auto;
+}
+
+.medicineName {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.priceCell {
+    text-align: right;
+    font-weight: normal;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 16px;
+}
+
+/* Route Dots */
+.dotOral {
+    background-color: #3b82f6; /* Blue */
+}
+
+.dotInject {
+    background-color: #ef4444; /* Red */
+}
+
+.dotExternal {
+    background-color: #10b981; /* Green */
+}
+
+.dotInhale {
+    background-color: #8b5cf6; /* Violet */
+}
+
+/* Route Header Dropdown Button Styles */
+.routeDropdownBtn {
+    background: none;
+    border: none;
+    padding: 2px 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    color: #475569;
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 4px;
+    transition: all 0.15s ease;
+    outline: none;
+    user-select: none;
+}
+
+.routeDropdownBtn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.routeFilterTextActive {
+    color: #0d9488;
+}
+
+.dropdownSvg {
+    width: 14px;
+    height: 14px;
+    color: #94a3b8;
+    transition: transform 0.2s ease, color 0.2s ease;
+    margin-left: 2px;
+}
+
+.routeDropdownBtn:hover .dropdownSvg {
+    color: #475569;
+}
+
+.dropdownSvg.isOpen {
+    transform: rotate(180deg);
+}
+
+/* Modal Form Styles */
+.modalForm {
+}
+
+.modalFormContent {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.modalFooter {
+    display: flex;
+    margin-top: 36px;
+}
+
+.submitBtn {
+    background: #0d9488 !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 4px rgba(13, 148, 136, 0.1) !important;
+    font-weight: 700;
+}
+
+.submitBtn:hover {
+    background: #0f766e !important;
+}
+
+/* 고급 설정 및 삭제 스타일 추가 */
+.advancedToggleContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+    margin-bottom: 2px;
+}
+
+.advancedToggleBtn {
+    font-size: 11.5px;
+    color: #94a3b8; /* slate-400 */
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.15s ease;
+    user-select: none;
+}
+
+.advancedToggleBtn:hover {
+    color: #64748b; /* slate-500 */
+}
+
+.deleteWarningArea {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-sizing: border-box;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+/* 원내/원외 닷 스타일 */
+.statusDot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.dotInHospital {
+    background-color: #10b981; /* Green */
+}
+
+.dotOutHospital {
+    background-color: #94a3b8; /* Slate/Gray */
+}
+
+.textInHospital {
+    color: #10b981; /* Green */
+    font-weight: 600;
+}
+
+.textOutHospital {
+    color: #64748b; /* Slate */
+    font-weight: 500;
+}

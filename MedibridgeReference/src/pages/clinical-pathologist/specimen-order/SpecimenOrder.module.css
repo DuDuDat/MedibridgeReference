@@ -1,0 +1,458 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.splitLayout {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+}
+
+.leftPanel {
+    flex: 1.55;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.rightPanel {
+    flex: 0.625;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.mainCard, .detailCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+}
+
+/* 필터 영역 */
+.filterSection {
+    flex-shrink: 0;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.searchBarRow {
+    width: 100%;
+}
+
+/* 탭 모듈 스타일 */
+.tabContainer {
+    flex-shrink: 0;
+    margin-bottom: 8px;
+}
+
+/* 테이블 영역 */
+.tableSection {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+/* 텍스트 스타일링 */
+.dateText {
+    font-weight: 600;
+    color: #334155;
+}
+
+.patientName {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.personalNumber {
+    font-weight: 600;
+    color: #475569;
+}
+
+.orderName {
+    font-weight: 500;
+    color: #0f172a;
+}
+
+/* 오더 상태 닷 스타일 */
+.statusDotWrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.statusDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.statusDotWait {
+    background-color: #2563eb;
+}
+
+.statusDotProgress {
+    background-color: #d97706;
+}
+
+.statusDotDone {
+    background-color: #059669;
+}
+
+.statusText {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* 선택된 행 강조 */
+.activeRow {
+    background-color: #fffbeb !important;
+}
+
+/* --- 우측 상세 및 바코드 레이아웃 --- */
+.detailHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.detailTitle {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.statusBadge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.statusWaitLabel {
+    background-color: #e0f2fe;
+    color: #0284c7;
+}
+
+.statusProgressLabel {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.statusDoneLabel {
+    background-color: #ecfdf5;
+    color: #059669;
+}
+
+/* 바코드 라벨 카드 (Slate/Gray & White 스타일) */
+.barcodeCard {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 28px 32px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 100%;
+    margin: 34px auto 24px auto;
+    box-sizing: border-box;
+}
+
+.barcodeInfo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.barcodeRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 17.5px;
+    color: #334155;
+    padding: 4px 0;
+}
+
+.barcodeLabel {
+    font-weight: 500;
+    color: #64748b;
+}
+
+.barcodeValue {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.barcodeVisualContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 24px 0 0 0;
+    background: transparent;
+    border-top: 1px dashed #e2e8f0;
+    box-sizing: border-box;
+}
+
+.barcodeLines {
+    display: flex;
+    height: 80px;
+    width: 100%;
+    align-items: stretch;
+    justify-content: center;
+    background: transparent;
+}
+
+.barcodeText {
+    font-size: 15.5px;
+    font-family: monospace;
+    font-weight: 700;
+    color: #475569;
+    letter-spacing: 3px;
+}
+
+.actionRow {
+    margin-top: auto;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+/* 비어있는 상태 카드 */
+.emptyDetailCard {
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.emptyIconDetail {
+    width: 48px;
+    height: 48px;
+    color: #94a3b8;
+}
+
+.emptyDetailText {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 260px;
+    margin: 0;
+}
+
+/* --- 바코드 일괄 인쇄용 프리뷰 스타일 --- */
+.printHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.printTitle {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.printSubtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.printGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 10px;
+    max-height: 480px;
+    overflow-y: auto;
+}
+
+/* 잘라 쓰는 바코드 라벨 카드 디자인 */
+.cuttableBarcodeCard {
+    border: 2px dashed #94a3b8;
+    background: #fafafa;
+    border-radius: 8px;
+    padding: 16px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+.cuttableBarcodeCard:hover {
+    border-color: #f59e0b;
+}
+
+/* 가위 절취 배지 */
+.scissorBadge {
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    background: #ffffff;
+    padding: 0 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9999px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.labelInfo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 6px;
+}
+
+.patientNameBadge {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.specimenTypeBadge {
+    background-color: #fef3c7;
+    color: #d97706;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+.labelOrderName {
+    font-size: 11.5px;
+    color: #64748b;
+    margin-bottom: 12px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+.printBarcodeContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.printBarcodeLines {
+    height: 48px;
+    width: 100%;
+}
+
+.printBarcodeText {
+    font-size: 12px;
+    font-family: monospace;
+    font-weight: 700;
+    color: #475569;
+    letter-spacing: 2px;
+}
+
+/* 필터 영역 일괄 출력 버튼 용 wrapper */
+.filterRowRight {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+/* --- 프린트 미디어 쿼리 --- */
+@media print {
+    /* HIS 기본 전체 레이아웃 숨김 */
+    body * {
+        visibility: hidden !important;
+    }
+
+    /* 브라우저 기본 모달 배경/그림자/헤더/버튼 등 인쇄 시 불필요한 영역 강제 숨김 */
+    [class*="backdrop"], [class*="container"], [class*="Modal"] {
+        background: transparent !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    /* 오직 바코드 카드 그리드 영역만 강제로 노출 */
+    .printGrid, .printGrid * {
+        visibility: visible !important;
+    }
+
+    .printGrid {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px !important;
+        overflow: visible !important;
+        max-height: none !important;
+        background: #ffffff !important;
+    }
+
+    .cuttableBarcodeCard {
+        background: #ffffff !important;
+        border: 2px dashed #64748b !important; /* 인쇄 시 선명한 회색 점선 */
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        height: auto !important;
+    }
+
+    .scissorBadge {
+        border-color: #64748b !important;
+    }
+}

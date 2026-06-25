@@ -1,0 +1,239 @@
+.loginContainer {
+    --space-label-to-input: 8px;
+    --space-form-group: 30px;
+    --space-section-header: 48px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    background: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1e293b;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.loginCard {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+    max-width: 840px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    gap: 48px;
+    box-sizing: border-box;
+    padding: 68px 0;
+}
+
+.loginFormColumn {
+    flex: 1.1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.loginDemoColumn {
+    flex: 0.9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-left: 1px solid #e2e8f0;
+    padding-left: 48px;
+    box-sizing: border-box;
+}
+
+.logoSection {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: var(--space-section-header);
+}
+
+.logoHeader {
+    display: flex;
+    align-items: center;
+}
+
+.logoTitle {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin: 0;
+    color: #1e293b;
+}
+
+.logoTitle span {
+    color: #0d9488;
+}
+
+.formGroup {
+    margin-bottom: var(--space-form-group);
+}
+
+.lastFormGroup {
+    margin-bottom: 48px;
+}
+
+.formLabel {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: var(--space-label-to-input);
+}
+
+.inputWrapper {
+    position: relative;
+}
+
+.formInput {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 15px 16px;
+    color: #1e293b;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.formInput:focus {
+    border-color: #0d9488;
+    box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.15);
+}
+
+.formInput::placeholder {
+    color: #94a3b8;
+}
+
+
+
+.demoHeader {
+    margin-bottom: 18px;
+}
+
+.demoTitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    margin: 0 0 6px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.demoGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.demoBtn {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 16px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-weight: 500;
+    color: #475569;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.demoBtn:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #1e293b;
+}
+
+.demoBtn:active {
+    background: #f1f5f9;
+}
+
+.demoIconChip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.demoIconChip svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Icon Chip Color Schemes */
+.demoIconChip.chipReceptionist svg {
+    stroke: #475569;
+    fill: none;
+}
+
+.demoIconChip.chipOutpatientNurse svg {
+    stroke: #e11d48;
+    fill: none;
+}
+
+.demoIconChip.chipDoctor svg {
+    stroke: #2563eb;
+    fill: none;
+}
+
+.demoIconChip.chipRadiologyTechnologist svg {
+    stroke: #7c3aed;
+    fill: none;
+}
+
+.demoIconChip.chipClinicalPathologist svg {
+    stroke: #d97706;
+    fill: none;
+}
+
+.demoIconChip.chipSurgeryAdmin svg {
+    stroke: #4f46e5;
+    fill: none;
+}
+
+.demoIconChip.chipInpatientNurse svg {
+    stroke: #0284c7;
+    fill: none;
+}
+
+.demoIconChip.chipPhysicalTherapist svg {
+    stroke: #65a30d;
+    fill: none;
+}
+
+.demoIconChip.chipPharmacist svg {
+    stroke: #0d9488;
+    fill: none;
+}
+
+.demoIconChip.chipAdmin svg {
+    stroke: #0f172a;
+    fill: none;
+}
+
+.footerText {
+    text-align: left;
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 60px;
+    width: 100%;
+    box-sizing: border-box;
+}

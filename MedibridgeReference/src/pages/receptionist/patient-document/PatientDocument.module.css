@@ -1,0 +1,213 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- Top Patient Selection Bar --- */
+.patientBarCard {
+    display: flex;
+    gap: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.barField {
+    flex: 1;
+}
+
+/* --- Bottom Flex Container --- */
+.billingContainer {
+    display: flex;
+    gap: 24px;
+    flex: 1;
+    min-height: 0;
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+/* --- Left Section (Clinical History) --- */
+.listSection {
+    flex: 1.3;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.filterBar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.dateRangeWrapper {
+    flex: 1;
+}
+
+.selectWrapper {
+    flex: 1;
+}
+
+.tableWrapper {
+    flex: 1;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+.actionBlock {
+    margin-top: 16px;
+    flex-shrink: 0;
+}
+
+/* --- Right Section (Detail / Issued List) --- */
+.detailSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.detailCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.cardTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.issuedTableWrapper {
+    flex: 1;
+    min-height: 0;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+}
+
+/* --- Total Price Box --- */
+.totalPriceBlock {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 8px;
+    padding: 14px 20px;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.totalLabel {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #5b21b6;
+}
+
+.totalValue {
+    font-size: 18px;
+    font-weight: 850;
+    color: #6d28d9;
+}
+
+.paymentActionBlock {
+    flex-shrink: 0;
+}
+
+/* --- Modal Search / Table --- */
+.modalSearch {
+    margin-bottom: 16px;
+}
+
+.modalTableWrapper {
+    max-height: 280px;
+    overflow-y: auto;
+    border: 1px solid #f1f5f9;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.modalFooter {
+    display: flex;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.tabContentPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modalSearchRow {
+    margin-bottom: 12px;
+}
+
+/* Custom solid buttons */
+
+/* Text Button for Deletion */
+.deleteTextBtn {
+    background: none;
+    border: none;
+    color: #ef4444;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 4px 8px;
+    transition: color 0.15s ease;
+    outline: none;
+}
+
+.deleteTextBtn:hover {
+    color: #b91c1c;
+    text-decoration: underline;
+}
+
+/* Custom indigo theme for payment button */
+.btnMildIndigo {
+    background: #6366f1 !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 4px rgba(99, 102, 241, 0.1) !important;
+}
+.btnMildIndigo:hover:not(:disabled) {
+    background: #4f46e5 !important;
+}
+

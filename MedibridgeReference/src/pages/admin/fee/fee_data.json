@@ -1,0 +1,8 @@
+{
+  "clinic_first_visit_fee": 16000,
+  "clinic_return_visit_fee": 11000,
+  "clinic_night_premium": 30,
+  "clinic_child_premium": 20,
+  "clinic_proxy_discount": 50,
+  "clinic_checkup_discount": 50
+}

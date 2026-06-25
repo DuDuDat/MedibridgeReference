@@ -1,0 +1,19 @@
+.group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.segment {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.separator {
+    flex: 0 0 auto;
+    color: #64748b;
+    font-weight: 600;
+    line-height: 1;
+}

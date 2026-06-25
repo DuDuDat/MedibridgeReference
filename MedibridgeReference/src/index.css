@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 1440px;
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* 전역 스크롤바 상하 꺽쇠(화살표 버튼) 제거 */
+::-webkit-scrollbar-button {
+  display: none !important;
+  height: 0 !important;
+  width: 0 !important;
+}

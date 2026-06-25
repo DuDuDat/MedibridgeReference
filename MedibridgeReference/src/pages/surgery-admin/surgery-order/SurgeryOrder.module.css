@@ -1,0 +1,505 @@
+.container {
+    display: flex;
+    gap: 24px;
+    height: 100%;
+    min-height: calc(100vh - 120px);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0; /* Align outer padding with receptionist Layout (32px padding already applied in contentViewport) */
+    background: #f8fafc;
+    color: #0f172a;
+    font-family: inherit;
+}
+
+.leftPanel {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.rightPanel {
+    flex: 1.3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* Dashboard Summary Cards */
+.summaryContainer {
+    display: flex;
+    gap: 16px;
+}
+
+.summaryCard {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.summaryIconWrapper {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iconTotal {
+    background: #e0e7ff;
+    color: #4f46e5;
+}
+
+.iconPending {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.iconUrgent {
+    background: #ffe4e6;
+    color: #e11d48;
+}
+
+.summaryInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.summaryLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.summaryValue {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* Tab + List Combined Card Container */
+.listCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow: hidden;
+    padding: 20px;
+    gap: 16px;
+    box-sizing: border-box;
+}
+
+/* Order List Scrollable panel content */
+.listScrollArea {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: calc(100vh - 360px);
+    padding-right: 4px;
+}
+
+.listScrollArea::-webkit-scrollbar {
+    width: 6px;
+}
+
+.listScrollArea::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.listScrollArea::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.orderCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.orderCard:hover {
+    border-color: #cbd5e1;
+    /* Removed transform: translateY(-1px) to keep flat aesthetics */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.orderCardActive {
+    border-color: #1e3a8a !important; /* Physician Blue theme color */
+    background: #f8fafc;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.05);
+}
+
+.orderCardUrgent {
+    border-left: 4px solid #e11d48;
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cardPatientInfo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.patientName {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.patientAgeGen {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #475569;
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.badgeUrgent {
+    background: #ffe4e6;
+    color: #e11d48;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.cardBody {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.surgeryName {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Meta Chips Row */
+.metaRow {
+    font-size: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.metaChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.chipIcon {
+    width: 12px;
+    height: 12px;
+    color: #64748b;
+    stroke-width: 2.2;
+}
+
+.cardDoctor {
+    font-weight: 600;
+    color: #475569;
+}
+
+.doctorText {
+    color: #4f46e5;
+    font-weight: 600;
+}
+
+.cardMemo {
+    font-size: 12.5px;
+    color: #475569;
+    background: #f8fafc;
+    padding: 8px 10px;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    word-break: break-all;
+    line-height: 1.45;
+}
+
+/* Detail & Assign Form Panel */
+.detailCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.detailHeader {
+    padding: 20px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.detailTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.detailSub {
+    font-size: 12.5px;
+    color: #64748b;
+}
+
+.detailBody {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.sectionTitle {
+    font-size: 13px;
+    font-weight: 700;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0 0 10px 0;
+    border-left: 3px solid #1e3a8a; /* Doctor Blue theme color border */
+    padding-left: 8px;
+}
+
+.infoGrid {
+    background: #f8fafc;
+    border: 1px solid #f1f5f9;
+    border-radius: 8px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13.5px;
+}
+
+.infoRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.infoKey {
+    color: #64748b;
+    font-weight: 500;
+}
+
+.infoValue {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.formRow {
+    display: flex;
+    gap: 12px;
+}
+
+.formRow > * {
+    flex: 1;
+}
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13.5px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    font-family: inherit;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    border-color: #1e3a8a; /* Physician Blue focus border */
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.08);
+}
+
+.textarea {
+    height: 70px;
+    resize: none;
+    line-height: 1.45;
+}
+
+.detailFooter {
+    padding: 16px 24px;
+    border-top: 1px solid #f1f5f9;
+    background: #fafafa;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Empty placeholder inside detail card */
+.emptyDetail {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.emptyDetailIcon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+    color: #cbd5e1;
+}
+
+.emptyDetailText {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* --- Scheduler Calendar Styles --- */
+.schedulerWrapper {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.01);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.schedulerTitleRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 8px;
+}
+
+.calendarGrid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.dayHeader {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    padding: 4px 0;
+}
+
+.dateCell {
+    border: 1px solid #f1f5f9;
+    border-radius: 6px;
+    background: #f8fafc;
+    padding: 6px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    min-height: 44px;
+    transition: all 0.15s ease;
+}
+
+.dateCell:hover {
+    background: #eff6ff; /* Light blue hover background (Physician theme) */
+    border-color: #cbd5e1;
+}
+
+.dateCellSelected {
+    background: #1e3a8a !important; /* Physician Blue selected background */
+    border-color: #1e3a8a !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(30, 58, 138, 0.15);
+}
+
+.dateCellDisabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background: #f1f5f9 !important;
+    border-color: #f1f5f9 !important;
+    color: #94a3b8 !important;
+}
+
+.dateNum {
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.dateCount {
+    font-size: 9.5px;
+    font-weight: 700;
+    color: #1e3a8a; /* Physician Blue text color */
+    background: #eff6ff;
+    padding: 1px 4px;
+    border-radius: 4px;
+    margin-top: 3px;
+    white-space: nowrap;
+}
+
+.dateCellSelected .dateCount {
+    color: #1e3a8a;
+    background: #ffffff;
+}
+
+.dateCellDisabled .dateCount {
+    display: none;
+}

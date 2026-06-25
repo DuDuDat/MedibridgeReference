@@ -1,0 +1,47 @@
+.emptyStateContainer {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 500px;
+}
+
+.emptyContent {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 280px;
+}
+
+/* 🌟 버튼 너비가 100%로 팽창하지 않고 글자 크기 + 패딩에 맞게 자동 조절되도록 오버라이드 */
+.emptyContent button {
+    width: auto !important;
+}
+
+.emptyIconWrapper {
+    background: #f1f5f9;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 24px;
+    box-sizing: border-box;
+}
+
+
+.emptyMessage {
+    font-size: 16px; /* 🌟 15px에서 16px로 폰트 크기 증량 */
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 24px 0;
+}
+
+.plusIcon {
+    width: 14px;
+    height: 14px;
+}

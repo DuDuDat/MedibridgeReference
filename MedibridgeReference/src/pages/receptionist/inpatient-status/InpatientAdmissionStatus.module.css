@@ -1,0 +1,222 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- Stats Header Cards --- */
+.statsSection {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.statCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+}
+
+.statLabel {
+    font-size: 13px;
+    font-weight: 500;
+    color: #64748b;
+    letter-spacing: -0.2px;
+}
+
+.statValue {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Occupancy Progress Widget */
+.occupancyWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+}
+
+.progressBarBg {
+    flex: 1;
+    background: #e2e8f0;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progressBar {
+    background: #4f46e5;
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+/* --- Filter & Search Section --- */
+.filterSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.searchBox {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+/* --- Main Content Section --- */
+.mainContent {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* --- Room Grid & Card Layout --- */
+.roomGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding-bottom: 24px;
+}
+
+.roomCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.roomCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.roomHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 10px;
+}
+
+.roomName {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.roomType {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.occupancyLabel {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.occupancyLabel strong {
+    color: #1e293b;
+    font-weight: 700;
+}
+
+/* Bed Container */
+.bedContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.bedNode {
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px dashed #cbd5e1;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.bedEmpty {
+    background: #f8fafc;
+    color: #94a3b8;
+}
+
+.bedOccupied {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #15803d;
+}
+
+.bedIcon {
+    width: 20px;
+    height: 20px;
+}
+
+.bedPatientName {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* --- List Table View styling --- */
+.tableCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+}
+
+.patientName {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.statusBadge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+
+.badgeIn {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.badgeDischarge {
+    background: #fff7ed;
+    color: #c2410c;
+}

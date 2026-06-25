@@ -1,0 +1,61 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+}
+
+.headerRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.searchWrapper {
+    flex: 1;
+}
+
+
+.tableWrapper {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+     flex-direction: column;
+
+}
+
+.tableWrapper > div{
+   flex: 1;
+    min-height: 0;
+    max-height: none;
+}
+
+.formRow2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.formLabel {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.btnGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}

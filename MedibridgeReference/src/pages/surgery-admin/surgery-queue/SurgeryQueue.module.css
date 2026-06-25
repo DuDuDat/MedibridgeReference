@@ -1,0 +1,258 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+    min-height: calc(100vh - 120px);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0; /* Align outer padding with receptionist Layout (32px padding already applied in contentViewport) */
+    background: #f8fafc;
+    font-family: inherit;
+}
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titleSection {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Dashboard summary counts */
+.summaryRow {
+    display: flex;
+    gap: 16px;
+}
+
+.summaryCard {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.summaryIconWrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.iconSchedule {
+    background: #e0e7ff;
+    color: #4f46e5;
+}
+
+.iconRunning {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.iconDone {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.summaryInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.summaryLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.summaryValue {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* Queue Grid / Table layout */
+.contentCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+}
+
+.tableWrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 13.5px;
+}
+
+.table th {
+    background: #f8fafc;
+    padding: 14px 16px;
+    font-weight: 600;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+}
+
+.tr:hover {
+    background: #fafafa;
+}
+
+/* Badges */
+.badgeStatus {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.status_예약완료 {
+    background: #e0e7ff;
+    color: #4f46e5;
+}
+
+.status_수술중 {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.status_완료 {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.roomTag {
+    font-weight: 600;
+    color: #0f172a;
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.wardTag {
+    color: #475569;
+    font-weight: 500;
+}
+
+/* Actions in Table */
+.actionGroup {
+    display: flex;
+    gap: 6px;
+}
+
+.actionBtn {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: #334155;
+}
+
+.actionBtn:hover {
+    border-color: #94a3b8;
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+.startBtn {
+    background: #16a34a;
+    border-color: #16a34a;
+    color: #ffffff;
+}
+
+.startBtn:hover {
+    background: #15803d;
+    border-color: #15803d;
+    color: #ffffff;
+}
+
+.completeBtn {
+    background: #475569;
+    border-color: #475569;
+    color: #ffffff;
+}
+
+.completeBtn:hover {
+    background: #334155;
+    border-color: #334155;
+    color: #ffffff;
+}
+
+/* Empty Placeholder inside container */
+.emptyCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    margin: 40px auto;
+    max-width: 400px;
+    width: 100%;
+}
+
+.emptyIcon {
+    width: 48px;
+    height: 48px;
+    color: #cbd5e1;
+    margin-bottom: 16px;
+}
+
+.emptyTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 8px 0;
+}
+
+.emptyText {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}

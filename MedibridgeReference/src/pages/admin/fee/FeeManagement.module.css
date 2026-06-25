@@ -1,0 +1,211 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.mainCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+    gap: 12px;
+}
+
+/* 헤더 영역 - 고정 */
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 8px;
+    flex-shrink: 0;
+}
+
+.titleArea {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pageTitle {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.pageDesc {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+.actionArea {
+    flex-shrink: 0;
+}
+
+.editActions {
+    display: flex;
+    gap: 10px;
+}
+
+/* 카드 내부 스크롤 영역 */
+.scrollContent {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-right: 6px;
+}
+
+/* 스크롤바 디자인 최적화 */
+.scrollContent::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollContent::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollContent::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.scrollContent::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* 섹션 스타일 */
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sectionTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+    padding-left: 8px;
+    border-left: 4px solid #10b981; /* emerald-500 */
+}
+
+/* 리스트 컨테이너 */
+.listContainer {
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* 개별 리스트 아이템 (행) */
+.listItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    transition: background-color 0.15s ease;
+}
+
+.listItem:last-child {
+    border-bottom: none;
+}
+
+.listItem:hover {
+    background-color: #fafbfd;
+}
+
+.itemInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    padding-right: 40px;
+}
+
+.itemName {
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.itemDesc {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* 값 렌더링부 */
+.itemValue {
+    flex-shrink: 0;
+    width: 200px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.numInput {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 4px !important;
+    padding: 8px 16px !important;
+    height: 38px !important;
+    width: 120px !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
+}
+
+.readOnlyInput {
+    background-color: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+    cursor: default !important;
+    box-shadow: none !important;
+}
+
+.readOnlyInput:focus {
+    border-color: #e2e8f0 !important;
+    box-shadow: none !important;
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.inputWrapper > div {
+    width: 120px !important;
+}
+
+/* Chrome, Safari, Edge, Opera에서 스피너 제거 */
+.numInput::-webkit-outer-spin-button,
+.numInput::-webkit-inner-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+
+/* Firefox에서 스피너 제거 */
+.numInput[type=number] {
+    -moz-appearance: textfield !important;
+}
+
+
+

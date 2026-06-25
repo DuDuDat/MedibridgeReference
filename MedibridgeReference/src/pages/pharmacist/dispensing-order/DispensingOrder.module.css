@@ -1,0 +1,182 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.splitLayout {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+}
+
+.leftPanel {
+    flex: 1.35;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.rightPanel {
+    flex: 0.75;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.mainCard, .detailCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+}
+
+/* 필터 영역 */
+.filterSection {
+    flex-shrink: 0;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.searchBarRow {
+    width: 100%;
+}
+
+.tabContainer {
+    flex-shrink: 0;
+    margin-bottom: 8px;
+}
+
+/* 테이블 영역 */
+.tableSection {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+/* 텍스트 스타일링 */
+.dateText {
+    font-weight: 600;
+    color: #334155;
+}
+
+.patientName {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.personalNumber {
+    font-weight: 600;
+    color: #475569;
+}
+
+/* 선택된 행 강조 */
+.activeRow {
+    background-color: #f0fdf4 !important;
+}
+
+/* --- 우측 상세 레이아웃 --- */
+.detailHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.detailTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.patientInfoSection {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+    flex-shrink: 0;
+}
+
+.medicationListSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.sectionTitle {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #334155;
+    margin-top: 0;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+
+.medicationName {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.actionRow {
+    margin-top: auto;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+/* 비어있는 상세 카드 */
+.emptyDetailCard {
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.emptyIconDetail {
+    width: 48px;
+    height: 48px;
+    color: #94a3b8;
+}
+
+.emptyDetailText {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 260px;
+    margin: 0;
+}

@@ -1,0 +1,257 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-right: 1px solid #e2e8f0;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: visible;
+    flex-shrink: 0;
+}
+
+.sidebarHeader {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Lock layout anchor to prevent jumping on collapse */
+    padding: 16px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    min-height: 70px; /* Increased height for larger logo icon */
+    box-sizing: border-box;
+    position: relative; /* Set anchor for absolute toggleBtn */
+    transition: padding 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logoArea {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow: hidden;
+    width: 170px; /* Explicit width for horizontal slide transition */
+    opacity: 1;
+    flex-shrink: 0; /* Keep size stable during collapse */
+    /* Expand width first, then fade in opacity to prevent text wrapping */
+    transition: opacity 0.13s ease 0.12s, width 0.25s cubic-bezier(0.4, 0, 0.2, 1) 0s;
+}
+
+.logoIcon {
+    width: 24px;
+    height: 24px;
+    color: #0f766e; /* Deepened aqua-teal for contrast */
+    flex-shrink: 0;
+}
+
+.logoText {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    white-space: nowrap;
+    opacity: 1;
+    flex-shrink: 0; /* Prevent text character crunching/shifting */
+}
+
+.logoText span {
+    color: #0f766e; /* Deepened aqua-teal for contrast */
+}
+
+.logoAreaCollapsed {
+    opacity: 0;
+    width: 0;
+    pointer-events: none;
+    /* Fade out opacity first, then collapse width to prevent right-pushing animation */
+    transition: opacity 0.08s ease 0s, width 0.17s cubic-bezier(0.4, 0, 0.2, 1) 0.08s;
+}
+
+.sidebarHeaderCollapsed {
+    padding: 16px 0; /* Reset left padding for true horizontal centering */
+}
+
+.toggleBtn {
+    background: #0f766e; /* Deepened aqua-teal background */
+    border: none; /* Strip border strokes */
+    color: #ffffff; /* White arrow */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px; /* Expanded horizontal click area */
+    height: 22px; /* Muted height for fine alignment */
+    border-radius: 4px 0 0 4px; /* Rounded left, flat right */
+    padding: 0;
+    transition: background-color 0.15s ease, right 0.25s cubic-bezier(0.4, 0, 0.2, 1), width 0.2s ease, height 0.2s ease, border-radius 0.2s ease;
+    flex-shrink: 0;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.toggleBtn:hover {
+    background-color: #0d524c; /* Deeper hover color */
+}
+
+.toggleBtnCollapsed {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%; /* Circle when collapsed */
+    border: none; /* No stroke */
+    background: #f1f5f9; /* Muted gray background */
+    color: #475569;
+    box-shadow: none;
+    position: absolute;
+    right: 22px; /* Center button (72px width - 28px button = 44px space / 2 = 22px) */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.toggleBtnCollapsed:hover {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.menuList {
+    display: flex;
+    flex-direction: column;
+    gap: 2px; /* Restored original vertical gap */
+    padding: 16px 12px;
+    margin: 0;
+    list-style: none;
+    flex: 1;
+}
+
+.menuItemWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 14px 12px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: #475569;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    box-sizing: border-box;
+    text-decoration: none;
+    overflow: hidden;
+}
+
+.menuItem:hover {
+    background-color: #f8fafc; /* Soft pastel gray/slate background */
+    color: #1e293b; /* Heightened active visibility */
+}
+
+.menuItemActive {
+    background-color: #ECF9F2; /* Soft pastel green background */
+    color: #1B7458 !important; /* Vibrant emerald green */
+    font-weight: 600;
+}
+
+.menuItemActive .menuIcon svg {
+    stroke: #1B7458; /* Vibrant emerald green */
+}
+
+.menuIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px; /* Scale up menu icon container */
+    height: 22px;
+    flex-shrink: 0;
+    margin-right: 12px;
+    transition: margin-right 0.2s ease;
+}
+
+.menuIconCollapsed {
+    margin-right: 0;
+}
+
+.menuIcon svg {
+    width: 22px; /* Scale up menu icon SVG path */
+    height: 22px;
+    stroke: currentColor;
+    fill: none;
+    display: block; /* Remove baseline inline gap */
+}
+
+.menuText {
+    font-size: 15px; /* Scale up menu item font size */
+    font-weight: 500;
+    line-height: 22px; /* Align text block height with the 22px icon container */
+    white-space: nowrap;
+    opacity: 1;
+    transition: opacity 0.15s ease;
+}
+
+.menuTextCollapsed {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* Tooltip Styling */
+.tooltip {
+    position: absolute;
+    left: 64px;
+    top: 50%;
+    transform: translateY(-50%) translateX(-6px);
+    background: #1e293b;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 999;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.tooltipActive {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+}
+
+.tooltipArrow {
+    position: absolute;
+    left: -3px;
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+    width: 6px;
+    height: 6px;
+    background: #1e293b;
+}
+
+/* Sidebar Footer & Logout styling */
+.sidebarFooter {
+    padding: 16px 12px;
+}
+
+.logoutBtn {
+    color: #475569;
+}
+
+.logoutBtn:hover {
+    background-color: #fef2f2 !important;
+    color: #9f1239 !important; /* Muted rose-red for premium aesthetics */
+}
+
+.logoutBtn:hover .logoutIcon svg {
+    stroke: #9f1239 !important; /* Muted rose-red for premium aesthetics */
+}
+
+.menuListCollapsed {
+    overflow: visible !important;
+}

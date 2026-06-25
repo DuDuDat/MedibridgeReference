@@ -1,0 +1,179 @@
+/* ==========================================================================
+   Panel Module Styles (패널 컴포넌트 스타일)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Panel.Group: 패널들을 묶어서 레이아웃(가로/세로 정렬)을 잡는 그룹 컨테이너
+   -------------------------------------------------------------------------- */
+.group {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 0;
+    min-width: 0;
+    display: flex;
+    gap: 24px;
+    height: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Panel: 기본 패널 루트 컨테이너 (흰 배경, 라운드 보더, 그림자 효과)
+   -------------------------------------------------------------------------- */
+.panel {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
+    height: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Panel.Header: 패널 상단 영역 (타이틀과 우측 컨트롤 배치)
+   -------------------------------------------------------------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 19px 24px 16px 24px;
+    flex-shrink: 0;
+}
+
+.header h1,
+.header h2,
+.header h3,
+.header h4 {
+    margin-top: 0;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.header:has(h1) {
+    padding-top: 24px;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-size: 22px;
+    margin-bottom: 0;
+}
+.header h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.header h3 {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+.header h4 {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Panel.Title: 패널 헤더 내부 타이틀 텍스트
+   -------------------------------------------------------------------------- */
+.title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Panel.Content: 패널 메인 내부 콘텐츠 영역 (스크롤바 자동 지원)
+   -------------------------------------------------------------------------- */
+.content {
+    padding: 0 24px 24px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.scrollable {
+    overflow-y: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Panel.Footer: 패널 하단 액션 버튼 영역
+   -------------------------------------------------------------------------- */
+.footer {
+    padding: 0 24px 24px 24px;
+    display: flex;
+    gap: 12px;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Size Scaling: 패널 크기 테마별 여백 및 폰트 사이즈 조정
+   ========================================================================== */
+
+/* xs (Extra Small) 사이즈 스케일링 */
+.size_xs .header {
+    padding: 19px 14px 16px 14px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.size_xs .title {
+    font-size: 12px;
+    font-weight: 500;
+}
+.size_xs .content {
+    padding: 0 14px 14px 14px;
+}
+.size_xs .footer {
+    padding: 0 14px 14px 14px;
+    gap: 6px;
+}
+
+/* sm (Small) 사이즈 스케일링 */
+.size_sm .header {
+    padding: 19px 18px 16px 18px;
+    font-size: 14px;
+    font-weight: 600;
+}
+.size_sm .title {
+    font-size: 14px;
+    font-weight: 600;
+}
+.size_sm .content {
+    padding: 0 18px 18px 18px;
+}
+.size_sm .footer {
+    padding: 0 18px 18px 18px;
+    gap: 8px;
+}
+
+/* md (Medium) 사이즈 스케일링 */
+.size_md .header {
+    font-size: 18px;
+    font-weight: 700;
+}
+.size_md .title {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* lg (Large) 사이즈 스케일링 */
+.size_lg .header {
+    padding: 19px 30px 16px 30px;
+    font-size: 24px;
+    font-weight: 800;
+}
+.size_lg .title {
+    font-size: 24px;
+    font-weight: 800;
+}
+.size_lg .content {
+    padding: 0 30px 30px 30px;
+}
+.size_lg .footer {
+    padding: 0 30px 30px 30px;
+    gap: 16px;
+}
+

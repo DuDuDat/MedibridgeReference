@@ -1,0 +1,361 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    /* Noto Sans KR 및 맑은 고딕 등을 font-family 앞단에 명시하여 한글/영문 모두 정상적으로 font-weight가 반영되도록 처리 */
+    font-family: "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.splitLayout {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+}
+
+.leftPanel {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.rightPanel {
+    flex: 1.0;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.mainCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+    min-height: 0;
+}
+
+.detailCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    height: 100%;
+}
+
+/* 필터 영역 (구분선 hr 제거) */
+.filterSection {
+    flex-shrink: 0;
+    padding-bottom: 12px;
+    box-sizing: border-box;
+}
+
+.compactFilterRow {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.filterItem {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* 탭 모듈 스타일 (공통 Tabs 컴포넌트 자체의 마진만 정의) */
+.tabContainer {
+    flex-shrink: 0;
+}
+
+/* 테이블 영역 */
+.tableSection {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+/* 텍스트 스타일링 */
+.dateText {
+    font-weight: 600;
+    color: #334155;
+}
+
+.patientName {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.personalNumber {
+    font-weight: 600;
+    color: #475569;
+}
+
+.orderName {
+    font-weight: 500;
+    color: #0f172a;
+}
+
+/* 선택된 행 하이라이트 */
+.activeRow {
+    background-color: #f5f3ff !important; /* violet-50 */
+}
+
+/* 우측 상세 패널 요소 스타일 */
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.cardTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.patientInfoSection {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.detailTableSection {
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.detailTableWrapper {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.detailOrderName {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+    flex-shrink: 0;
+}
+
+.findingSection {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sectionTitle {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #475569;
+    margin: 0 0 12px 0;
+    flex-shrink: 0;
+}
+
+.findingBox {
+    background-color: #f8fafc; /* slate-50 */
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.findingContent {
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.6;
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.emptyDetailCard {
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.emptyIconDetail {
+    width: 48px;
+    height: 48px;
+    color: #94a3b8;
+}
+
+.emptyDetailText {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 280px;
+    margin: 0;
+}
+
+/* 세부 처방 오더 목록 테이블의 로우 hover 효과 */
+.detailTableSection tbody tr {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.detailTableSection tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* 모달 본문 레이아웃 */
+.modalBody {
+    display: flex;
+    gap: 24px; /* 좌우 이미지와 텍스트 섹션의 명확한 분리를 위해 간격 확대 */
+    align-items: flex-start;
+    padding-bottom: 10px;
+}
+
+.modalImageWrapper {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.modalRightSection {
+    flex: 1.0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px; /* 촬영 정보와 판독 소견 사이의 상하 간격 확대 */
+    min-width: 0;
+}
+
+/* 2열 배열 형식의 촬영 정보 그리드 */
+.modalInfoGrid2Col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 12px; /* 상하 행 간격을 16px로 대폭 늘려 시원하게 띄움 */
+    margin-bottom: 4px;
+}
+
+.modalInfoItem {
+    display: flex;
+    flex-direction: column;
+    gap: 6px; /* label과 value 사이의 상하 간격 조정 */
+}
+
+.modalInfoLabel {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.modalInfoValue {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.modalImageContainer {
+    width: 100%;
+    height: 320px; /* 기존 240px에서 높이를 키워 공간 확보 */
+    background-color: #0f172a; /* 어두운 배경으로 엑스레이/CT 이미지 조화 */
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #cbd5e1;
+}
+
+.modalImage {
+    max-width: 100%;
+    max-height: 320px; /* 기존 240px에서 높이를 키움 */
+    object-fit: contain;
+}
+
+.noImagePlaceholder {
+    width: 100%;
+    height: 320px; /* 기존 240px에서 높이를 키움 */
+    background-color: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    gap: 8px;
+}
+
+.placeholderIcon {
+    width: 40px;
+    height: 40px;
+    color: #cbd5e1;
+}
+
+.modalFindingContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.modalFindingTitle {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #334155;
+    margin: 0;
+}
+
+.modalFindingBox {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    box-sizing: border-box;
+    min-height: 180px; /* 판독 소견을 볼 공간을 충분히 확보하기 위해 최소 높이 설정 */
+    display: flex;
+    flex-direction: column;
+}
+
+.modalFindingContent {
+    font-size: 13.5px;
+    color: #475569;
+    line-height: 1.6;
+    margin: 0;
+    white-space: pre-wrap;
+}
+

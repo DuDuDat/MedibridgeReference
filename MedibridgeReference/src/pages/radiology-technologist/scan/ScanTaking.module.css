@@ -1,0 +1,648 @@
+.container {
+    display: flex;
+    gap: 24px;
+    height: 100%;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+.leftCard {
+    flex: 2.1;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 500px;
+}
+
+.rightCard {
+    flex: 0.8;
+    min-width: 340px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 32px 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 500px;
+}
+
+.cardHeader {
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 12px;
+}
+
+.cardTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+/* Patient Profile */
+.patientProfile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #c084fc;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.patientName {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.patientMeta {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+/* Details */
+.orderDetail {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.detailItem {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detailLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.detailValue {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.badge.x-ray {
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+}
+
+.badge.ct {
+    background: #f5f3ff;
+    color: #7c3aed;
+    border: 1px solid #ddd6fe;
+}
+
+.badge.mri {
+    background: #ecfdf5;
+    color: #059669;
+    border: 1px solid #a7f3d0;
+}
+
+.badge.us {
+    background: #ecfeff;
+    color: #0891b2;
+    border: 1px solid #a5f3fc;
+}
+
+/* Status Box */
+.statusBox {
+    background: #f8fafc;
+    padding: 14px;
+    border-radius: 8px;
+    border-left: 4px solid #7c3aed;
+}
+
+.statusLabel {
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.statusValue {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.readyText { color: #64748b; }
+.scanningText { color: #d97706; }
+.completedText { color: #059669; }
+.sentText { color: #2563eb; }
+
+.screenViewport {
+    flex: 1;
+    background: #0f172a; /* Dark space background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+}
+
+/* Viewport Placeholders */
+.viewportPlaceholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    text-align: center;
+}
+
+.cameraIcon {
+    width: 64px;
+    height: 64px;
+    color: #475569;
+    margin-bottom: 16px;
+    opacity: 0.6;
+}
+
+.placeholderText {
+    color: #94a3b8;
+    font-size: 14px;
+    max-width: 280px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Scanning Screen Viewport */
+.scanningViewport {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding: 24px;
+}
+
+.progressContainer {
+    width: 60%;
+    height: 8px;
+    background: #1e293b;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progressBar {
+    height: 100%;
+    background: #7c3aed;
+    border-radius: 4px;
+    transition: width 0.1s linear;
+}
+
+.scanningLabel {
+    color: #e2e8f0;
+    font-size: 14.5px;
+    font-weight: 600;
+    margin: 0;
+    white-space: nowrap;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Result Viewport */
+.resultViewport {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.resultImage {
+    max-width: 95%;
+    max-height: calc(100% - 32px);
+    object-fit: contain;
+    border-radius: 4px;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.resultImageSent {
+    opacity: 0.3;
+}
+
+.sentOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.5);
+}
+
+.successToast {
+    background: #10b981;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.successToast svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Controls */
+.screenControls {
+    flex: none;
+    height: 84px;
+    border-top: 1px solid #e2e8f0;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.exposeBtn {
+    background: #7c3aed;
+    color: #ffffff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.exposeBtn:hover {
+    background: #6d28d9;
+}
+
+.exposeBtn:active {
+    transform: scale(0.97);
+}
+
+.scanningBtn {
+    background: #475569;
+    cursor: not-allowed;
+}
+
+.spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #ffffff;
+    animation: spin 0.8s infinite linear;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.sentBtnActive {
+    background: #1e293b;
+    cursor: not-allowed;
+}
+
+/* Action Group */
+.actionGroup {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.retryBtn {
+    flex: none;
+    min-width: 120px;
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.retryBtn:hover {
+    background: #e2e8f0;
+}
+
+.sendBtn {
+    flex: 2;
+    background: #10b981;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.sendBtn:hover {
+    background: #059669;
+}
+
+.sendBtn:active {
+    transform: scale(0.98);
+}
+
+/* Finding area styling */
+.findingField {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.findingHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.infoAndFindingSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 16px 4px;
+    box-sizing: border-box;
+}
+
+.submitSection {
+    margin-top: 18px;
+    width: 100%;
+}
+
+.findingTitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #475569;
+    letter-spacing: -0.01em;
+}
+
+.aiBtnAnalyzing {
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+.sparkleIcon {
+    width: 14px;
+    height: 14px;
+}
+
+.aiBtnAnalyzing .sparkleIcon {
+    animation: spin 2s infinite linear;
+}
+
+.findingTextarea {
+    width: 100%;
+    height: 120px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 13.5px;
+    font-family: inherit;
+    line-height: 1.6;
+    color: #1e293b;
+    resize: none;
+    outline: none;
+    box-sizing: border-box;
+    background: #fafafa;
+    transition: all 0.25s ease;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.findingTextarea:focus {
+    border-color: #a855f7;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.1), inset 0 1px 2px rgba(0, 0, 0, 0.01);
+}
+
+.findingTextarea:disabled {
+    background: #f8fafc;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.9; transform: scale(1); }
+    50% { opacity: 0.75; transform: scale(0.97); }
+}
+
+/* Custom Dropdown Field styling */
+.dropdownField {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+
+.dropdownTrigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 50px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 0 16px;
+    background: #ffffff;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.dropdownTrigger:hover:not(.disabled) {
+    border-color: #7c3aed;
+}
+
+.dropdownTrigger.disabled {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    cursor: not-allowed;
+}
+
+.triggerValue {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.orderText {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.arrowIcon {
+    width: 20px;
+    height: 20px;
+    color: #94a3b8;
+    transition: transform 0.2s ease;
+    margin-left: 8px;
+}
+
+.arrowIcon.open {
+    transform: rotate(180deg);
+}
+
+.optionsList {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.dropdownOption {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 6px 12px !important;
+    border-radius: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    box-sizing: border-box;
+}
+
+.dropdownOption:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.dropdownOption:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.optionText {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #475569;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+/* Badge sizes inside select dropdown options */
+.optionsList .badge {
+    font-size: 12px !important;
+    font-weight: 700;
+    padding: 3px 10px !important;
+    border-radius: 9999px;
+    line-height: 1.2;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 22px !important;
+    box-sizing: border-box;
+}
+
+.dropdownTrigger .badge {
+    font-size: 13px !important;
+    font-weight: 700;
+    padding: 4px 12px !important;
+    border-radius: 9999px;
+    line-height: 1.2;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px !important;
+    box-sizing: border-box;
+}
+
+.badge.ready {
+    background: #f1f5f9;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+}
+
+.badge.scanning {
+    background: #fffbeb;
+    color: #d97706;
+    border: 1px solid #fef3c7;
+}
+
+.badge.completed {
+    background: #ecfdf5;
+    color: #059669;
+    border: 1px solid #d1fae5;
+}
+
+.badge.sent {
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #dbeafe;
+}

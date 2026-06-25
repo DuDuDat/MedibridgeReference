@@ -1,0 +1,180 @@
+.dashboardContainer {
+    display: flex;
+    min-height: 100vh;
+    background: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1e293b;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.mainWrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background: #f8fafc;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.mainHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 32px;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.headerLeft {
+    display: flex;
+    flex-direction: column;
+}
+
+.mainTitle {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.headerRight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.scanBtn {
+    background: #7c3aed;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.scanBtn:hover {
+    background: #6d28d9;
+}
+
+.contentViewport {
+    flex: 1;
+    padding: 32px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* --- Modality Selection Modal Styles --- */
+.modalTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.modalSubText {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 20px 0;
+}
+
+.modalityGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.modalityCard {
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #ffffff;
+}
+
+.modalityCard:hover {
+    border-color: #7c3aed;
+    background: #f5f3ff;
+}
+
+.modalityIcon {
+    width: 32px;
+    height: 32px;
+    color: #64748b;
+    margin-bottom: 12px;
+    transition: color 0.15s ease;
+}
+
+.modalityCard:hover .modalityIcon {
+    color: #7c3aed;
+}
+
+.modalityName {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* 로딩 스피너 및 호출 완료 모달 스타일 */
+.callModalBody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 10px 10px 10px;
+    text-align: center;
+}
+
+.spinnerContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f1f5f9;
+    border-top: 4px solid #4f46e5;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.callingMessage {
+    font-size: 16px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.callModalFooter {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
